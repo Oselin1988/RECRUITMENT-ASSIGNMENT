@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-11-27T15:26:36.825024+00:00",
+  "project": "/mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02",
+  "fastq_directory": "/mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02/fastq",
+  "reference_index": "/mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02/detector/reference_panel/combined_sources.mmi",
+  "reference_map": "/mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02/detector/reference_panel/reference_id_map.tsv",
+  "ground_truth_used_for_detection": false,
+  "ground_truth_used_for_evaluation_only": true,
+  "alignment_reuse_source": "/mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02/detector/step2_results/alignments",
+  "samples": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Staphylococcus aureus"
+  ],
+  "negative_control_samples": [
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "alignment": {
+    "mapper": "minimap2",
+    "preset": "map-ont",
+    "secondary": true,
+    "max_secondary": 20,
+    "secondary_score_ratio": 0.5,
+    "threads": 4
+  },
+  "read_evidence_filters": {
+    "minimum_MAPQ": 20,
+    "minimum_aligned_query_fraction": 0.5,
+    "minimum_approximate_identity": 0.75
+  },
+  "sample_call_rule": "high-confidence pathogen read count >= max(minimum_support, maximum negative-control count + 1)",
+  "minimum_independent_read_support": 2,
+  "operational_thresholds": {
+    "Klebsiella pneumoniae": 2,
+    "Pseudomonas aeruginosa": 2,
+    "Staphylococcus aureus": 2
+  },
+  "cross_fitted_negative_control_evaluation": "Each negative control is evaluated using a threshold calibrated from the other three negative controls; infection samples use all four negative controls.",
+  "pooled_cross_fitted_metrics": {
+    "n": 21,
+    "TP": 3,
+    "FP": 0,
+    "TN": 18,
+    "FN": 0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "precision_PPV": 1.0,
+    "NPV": 1.0,
+    "F1": 1.0,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "MCC": 1.0
+  },
+  "read_counts_by_sample": {
+    "S01": 7111,
+    "S02": 9010,
+    "S03": 22274,
+    "S04": 7121,
+    "S05": 7123,
+    "S06": 7131,
+    "S07": 8
+  },
+  "high_confidence_pathogen_reads_by_sample": {
+    "S01": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 9
+    },
+    "S02": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 1705,
+      "Staphylococcus aureus": 0
+    },
+    "S03": {
+      "Klebsiella pneumoniae": 14699,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 0
+    },
+    "S04": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 0
+    },
+    "S05": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 0
+    },
+    "S06": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 0
+    },
+    "S07": {
+      "Klebsiella pneumoniae": 0,
+      "Pseudomonas aeruginosa": 0,
+      "Staphylococcus aureus": 0
+    }
+  }
+}

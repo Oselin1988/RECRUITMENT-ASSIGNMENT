@@ -1,0 +1,8 @@
+sample_id	total_reads	primary_assigned_reads	unmapped_reads	host_primary_reads	commensal_primary_reads	contaminant_primary_reads	target_pathogen_primary_reads	high_confidence_target_read_total
+S01	7111	6642	469	6595	30	8	9	9
+S02	9010	8440	570	6689	35	7	1709	1705
+S03	22274	21493	781	6722	35	9	14727	14699
+S04	7121	6626	495	6583	35	8	0	0
+S05	7123	6619	504	6575	38	6	0	0
+S06	7131	6605	526	6566	32	7	0	0
+S07	8	8	0	0	0	8	0	0

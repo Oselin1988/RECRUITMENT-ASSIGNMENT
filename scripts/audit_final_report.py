@@ -199,7 +199,7 @@ if sample_summary_path.is_file() and component_path.is_file() and 'fastq_stats' 
         q = fastq_stats.get(sid)
         comp_match &= expected == observed and q is not None and expected == q[:2]
     check("Component, sample-summary and FASTQ totals reconcile", comp_match)
-    check("21 component-yield rows", len(comp) == 21, str(len(comp)))
+    check("22 component-yield rows", len(comp) == 22, str(len(comp)))
 else:
     check("Sample/component summary files exist", False)
 

@@ -1,0 +1,4 @@
+pathogen	negative_controls	control_support_counts	maximum_negative_control_count	minimum_independent_read_support	operational_threshold_reads
+Klebsiella pneumoniae	S04,S05,S06,S07	S04:0;S05:0;S06:0;S07:0	0	2	2
+Pseudomonas aeruginosa	S04,S05,S06,S07	S04:0;S05:0;S06:0;S07:0	0	2	2
+Staphylococcus aureus	S04,S05,S06,S07	S04:0;S05:0;S06:0;S07:0	0	2	2

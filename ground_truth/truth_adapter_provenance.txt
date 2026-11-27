@@ -1,0 +1,8 @@
+Detector truth adapter provenance
+=================================
+Authoritative source: /mnt/data/BioAI_ONT_Assignment/independent_holdout_20261126/parallel_regeneration_trial_02/ground_truth/ground_truth.tsv
+Mapped source field: present_at_sequencing
+Detector-required field: present
+Records: 21 pathogen/sample combinations
+Previously verified against corrected evaluation truth: exact match
+SHA256: e3595d22f8a4b7335af12e4ba9c822de96084d6e1cc8338d124a205e4f7c1739

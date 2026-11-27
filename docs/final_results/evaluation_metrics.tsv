@@ -1,0 +1,6 @@
+scope	n	TP	FP	TN	FN	sensitivity	specificity	precision_PPV	NPV	F1	accuracy	balanced_accuracy	MCC
+Klebsiella pneumoniae	7	1	0	6	0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+Pseudomonas aeruginosa	7	1	0	6	0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+Staphylococcus aureus	7	1	0	6	0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+POOLED_21_DECISIONS	21	3	0	18	0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+POOLED_OPERATIONAL_CALLS_NOT_CROSSFITTED	21	3	0	18	0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0

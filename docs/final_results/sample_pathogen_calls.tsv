@@ -1,0 +1,22 @@
+sample_id	pathogen	high_confidence_support_reads	operational_threshold_reads	operational_presence_call	evaluation_threshold_reads	evaluation_presence_call	evaluation_threshold_basis	ground_truth_presence	operational_call_correct	evaluation_call_correct
+S01	Klebsiella pneumoniae	0	2	0	2	0	all-negative-controls	0	1	1
+S01	Pseudomonas aeruginosa	0	2	0	2	0	all-negative-controls	0	1	1
+S01	Staphylococcus aureus	9	2	1	2	1	all-negative-controls	1	1	1
+S02	Klebsiella pneumoniae	0	2	0	2	0	all-negative-controls	0	1	1
+S02	Pseudomonas aeruginosa	1705	2	1	2	1	all-negative-controls	1	1	1
+S02	Staphylococcus aureus	0	2	0	2	0	all-negative-controls	0	1	1
+S03	Klebsiella pneumoniae	14699	2	1	2	1	all-negative-controls	1	1	1
+S03	Pseudomonas aeruginosa	0	2	0	2	0	all-negative-controls	0	1	1
+S03	Staphylococcus aureus	0	2	0	2	0	all-negative-controls	0	1	1
+S04	Klebsiella pneumoniae	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S04	Pseudomonas aeruginosa	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S04	Staphylococcus aureus	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S05	Klebsiella pneumoniae	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S05	Pseudomonas aeruginosa	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S05	Staphylococcus aureus	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S06	Klebsiella pneumoniae	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S06	Pseudomonas aeruginosa	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S06	Staphylococcus aureus	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S07	Klebsiella pneumoniae	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S07	Pseudomonas aeruginosa	0	2	0	2	0	leave-one-negative-control-out	0	1	1
+S07	Staphylococcus aureus	0	2	0	2	0	leave-one-negative-control-out	0	1	1
