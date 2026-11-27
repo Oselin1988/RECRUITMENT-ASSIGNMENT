@@ -25,3 +25,8 @@ __pycache__/
 # Local VM helper files
 PUBLISH_TO_GITHUB.sh
 VM_REPRO_DISCOVERY_REPORT.txt
+
+# Local reference assets and generated regeneration outputs
+/reproducibility/source/generated_*/
+/reproducibility/source/references/**
+!/reproducibility/source/references/README.md
