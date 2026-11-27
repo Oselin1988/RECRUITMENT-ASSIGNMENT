@@ -1,0 +1,43 @@
+sample_id	sample_type	organism	role	present_before_contamination	introduced_by_contamination	present_at_sequencing	copies_per_ml	relative_depth_x	reference_accession	design_stage
+S01	confirmed_infection	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S01	confirmed_infection	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S01	confirmed_infection	Staphylococcus aureus	target_pathogen	1	0	1	10	0.01	NC_007793.1	pre_reagent_contamination
+S01	confirmed_infection	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S01	confirmed_infection	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S01	confirmed_infection	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S02	confirmed_infection	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S02	confirmed_infection	Pseudomonas aeruginosa	target_pathogen	1	0	1	1000	1.0	NC_002516.2	pre_reagent_contamination
+S02	confirmed_infection	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S02	confirmed_infection	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S02	confirmed_infection	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S02	confirmed_infection	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S03	confirmed_infection	Klebsiella pneumoniae	target_pathogen	1	0	1	10000	10.0	NC_009648.1	pre_reagent_contamination
+S03	confirmed_infection	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S03	confirmed_infection	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S03	confirmed_infection	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S03	confirmed_infection	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S03	confirmed_infection	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S04	healthy_donor	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S04	healthy_donor	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S04	healthy_donor	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S04	healthy_donor	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S04	healthy_donor	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S04	healthy_donor	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S05	healthy_donor	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S05	healthy_donor	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S05	healthy_donor	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S05	healthy_donor	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S05	healthy_donor	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S05	healthy_donor	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S06	healthy_donor	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S06	healthy_donor	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S06	healthy_donor	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S06	healthy_donor	Staphylococcus epidermidis	commensal_near_neighbour	1	0	1		0.05	NC_004461.1	pre_reagent_contamination
+S06	healthy_donor	Homo sapiens	host_background	1	0	1		1.0	GCF_000001405.40	pre_reagent_contamination
+S06	healthy_donor	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing
+S07	extraction_blank	Klebsiella pneumoniae	target_pathogen	0	0	0	0	0.0	NC_009648.1	pre_reagent_contamination
+S07	extraction_blank	Pseudomonas aeruginosa	target_pathogen	0	0	0	0	0.0	NC_002516.2	pre_reagent_contamination
+S07	extraction_blank	Staphylococcus aureus	target_pathogen	0	0	0	0	0.0	NC_007793.1	pre_reagent_contamination
+S07	extraction_blank	Staphylococcus epidermidis	commensal_near_neighbour	0	0	0		0	NC_004461.1	pre_reagent_contamination
+S07	extraction_blank	Homo sapiens	host_background	0	0	0		0	GCF_000001405.40	pre_reagent_contamination
+S07	extraction_blank	Methylorubrum extorquens AM1	simulated_reagent_contaminant	0	1	1		0.005	NC_012808.1	post_baseline_pre_sequencing

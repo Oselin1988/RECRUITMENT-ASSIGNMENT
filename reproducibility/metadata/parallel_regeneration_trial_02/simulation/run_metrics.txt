@@ -1,0 +1,5 @@
+runtime_seconds	570.63
+runtime_minutes	9.51
+wall_clock_total_seconds	570.96
+wall_clock_total_minutes	9.52
+wall_clock_scope	parallel wrapper through validation, metadata and checksums

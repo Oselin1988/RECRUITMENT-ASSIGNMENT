@@ -1,0 +1,287 @@
+{
+  "execution_mode": "parallel independent Badread subprocesses",
+  "worker_count": 4,
+  "sample_count": 7,
+  "original_simulator": "simulation/simulate_dataset.py",
+  "original_simulator_sha256": "3d34fff2b343d455e5fd86a61afa6f6f70da57039bc5dce5b876273ac83311c3",
+  "parallel_wrapper": "simulate_dataset_parallel.py",
+  "parallel_wrapper_sha256": "03456f5ae5436d9b7034bc28f25f1e1bf837f4776b2bccd79632e17549187497",
+  "component_split": {
+    "sample_id": "S03",
+    "component": "Klebsiella_pneumoniae",
+    "original_requested_depth_x": 10.0,
+    "subrun_count": 4,
+    "subrun_depth_x_each": 2.5,
+    "seed_rule": "base_seed + (part_index_1_based * 1000003)"
+  },
+  "seed_policy": "Unsplit components retain the original serial component seed. The split S03 Klebsiella component uses four deterministic, distinct seeds.",
+  "badread_parameters": {
+    "length": [
+      3500,
+      1800
+    ],
+    "identity": "92,99,3",
+    "error_model": "nanopore2023",
+    "qscore_model": "nanopore2023",
+    "junk_reads_percent": 1,
+    "random_reads_percent": 1,
+    "chimeras_percent": 1,
+    "retained_length_bp": [
+      500,
+      10000
+    ]
+  },
+  "jobs": [
+    {
+      "sample_id": "S01",
+      "component": "Staphylococcus_aureus",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.01,
+      "original_component_depth_x": 0.01,
+      "seed": 20261143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S01_Staphylococcus_aureus_part01.log"
+    },
+    {
+      "sample_id": "S01",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20261244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S01_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S01",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20261345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S01_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S01",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20261446,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S01_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S02",
+      "component": "Pseudomonas_aeruginosa",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20271143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S02_Pseudomonas_aeruginosa_part01.log"
+    },
+    {
+      "sample_id": "S02",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20271244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S02_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S02",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20271345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S02_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S02",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20271446,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S02_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Klebsiella_pneumoniae",
+      "part": 1,
+      "parts": 4,
+      "subrun_depth_x": 2.5,
+      "original_component_depth_x": 10.0,
+      "seed": 21281146,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Klebsiella_pneumoniae_part01.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Klebsiella_pneumoniae",
+      "part": 2,
+      "parts": 4,
+      "subrun_depth_x": 2.5,
+      "original_component_depth_x": 10.0,
+      "seed": 22281149,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Klebsiella_pneumoniae_part02.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Klebsiella_pneumoniae",
+      "part": 3,
+      "parts": 4,
+      "subrun_depth_x": 2.5,
+      "original_component_depth_x": 10.0,
+      "seed": 23281152,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Klebsiella_pneumoniae_part03.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Klebsiella_pneumoniae",
+      "part": 4,
+      "parts": 4,
+      "subrun_depth_x": 2.5,
+      "original_component_depth_x": 10.0,
+      "seed": 24281155,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Klebsiella_pneumoniae_part04.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20281244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20281345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S03",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20281446,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S03_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S04",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20291143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S04_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S04",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20291244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S04_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S04",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20291345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S04_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S05",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20301143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S05_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S05",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20301244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S05_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S05",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20301345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S05_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S06",
+      "component": "Staphylococcus_epidermidis_commensal",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.05,
+      "original_component_depth_x": 0.05,
+      "seed": 20311143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S06_Staphylococcus_epidermidis_commensal_part01.log"
+    },
+    {
+      "sample_id": "S06",
+      "component": "Homo_sapiens_host_panel",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 1.0,
+      "original_component_depth_x": 1.0,
+      "seed": 20311244,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S06_Homo_sapiens_host_panel_part01.log"
+    },
+    {
+      "sample_id": "S06",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20311345,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S06_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    },
+    {
+      "sample_id": "S07",
+      "component": "Methylorubrum_extorquens_AM1_contaminant",
+      "part": 1,
+      "parts": 1,
+      "subrun_depth_x": 0.005,
+      "original_component_depth_x": 0.005,
+      "seed": 20321143,
+      "log_file": "parallel_regeneration_trial_02/logs/badread_S07_Methylorubrum_extorquens_AM1_contaminant_part01.log"
+    }
+  ],
+  "interpretation": "The four S03 Klebsiella sub-runs have aggregate requested depth 10x. The generated reads are not byte-identical to the original single-run 10x simulation; random reads differ, while the stated aggregate design and Badread model parameters are retained."
+}

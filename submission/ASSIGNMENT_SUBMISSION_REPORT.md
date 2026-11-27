@@ -44,6 +44,27 @@ Likely artefact-sensitive features include the fixed Badread error model, select
 
 2. **10× more compute:** expand stress testing across alternative ONT error/Q-score models, identity and read-length distributions, chimera rates, related-species references and contaminant backgrounds. Re-evaluate the frozen detector on these conditions and, where suitable independent data are available, assess transfer beyond the synthetic benchmark.
 
+## Reproducibility package and ground truth
+
+The complete fixed-seed simulation source is supplied with this report.
+The parallel execution wrapper is `reproducibility/source/simulate_dataset_parallel.py`,
+and the underlying seven-sample simulator is
+`reproducibility/source/simulation/simulate_dataset.py`. The sample-level
+ground-truth table is supplied as `submission/ground_truth.tsv` (42 data rows).
+
+The simulation uses fixed seed **20261126** and four concurrent Badread
+workers. The submitted regeneration entry point is
+`reproducibility/regenerate.sh`. It creates a new output directory, runs
+the parallel simulator, and checks the regenerated ground truth
+byte-for-byte against the submitted TSV. It enforces a 600-second
+runtime limit.
+
+The recorded parallel regeneration completed in **570.96 seconds
+(9.52 minutes)**, including validation, metadata generation and checksums.
+The recorded environment used Badread 0.4.2 and samtools 1.25.
+Reference FASTA files are identified in `references/README.md`; large
+reference files are supplied locally rather than committed to GitHub.
+
 ## References
 
 1. Wick RR, Judd LM, Holt KE. Badread: simulation of errors in long-read sequencing. *J Open Source Softw.* 2019;4(36):1316. doi:10.21105/joss.01316.

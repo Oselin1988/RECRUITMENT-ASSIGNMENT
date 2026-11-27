@@ -1,0 +1,15 @@
+Python:
+Python 3.11.18
+
+Badread:
+Badread v0.4.2
+
+samtools:
+samtools 1.25
+Using htslib 1.25
+
+Biopython:
+1.88
+
+Fixed seed: 20261126
+Badread workers: 4

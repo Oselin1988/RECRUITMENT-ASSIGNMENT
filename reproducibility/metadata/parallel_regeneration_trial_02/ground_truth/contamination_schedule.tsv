@@ -1,0 +1,8 @@
+sample_id	organism	role	introduced_after_baseline_design	relative_depth_x	simulation_reference_accession	documented_replicons	stage
+S01	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S02	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S03	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S04	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S05	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S06	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing
+S07	Methylorubrum extorquens AM1	simulated_reagent_contaminant	1	0.005	NC_012808.1	NC_012807.1;NC_012808.1;NC_012809.1;NC_012810.1;NC_012811.1	post_baseline_pre_sequencing

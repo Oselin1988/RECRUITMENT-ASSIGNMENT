@@ -14,3 +14,10 @@ __pycache__/
 *.py[cod]
 *.log
 .DS_Store
+
+# Local reference FASTA assets (documented in references/README.md)
+/references/**/*.fna
+/references/**/*.fna.fai
+
+# Generated regeneration outputs
+/reproducibility/generated_*/
