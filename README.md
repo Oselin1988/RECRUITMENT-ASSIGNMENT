@@ -1,4 +1,4 @@
-# ONT Recruitment Assignment
+# Simulation-Based Evaluation of Bacterial Read Identification in Human-Background Oxford Nanopore Sequencing Data
 
 This repository contains the assignment submission, final technical report,
 detector source code, evaluation outputs and reproducibility documentation
