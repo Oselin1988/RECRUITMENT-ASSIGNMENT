@@ -48,7 +48,7 @@ declare -a REQUIRED=(
 )
 
 for rel in "${REQUIRED[@]}"; do
-    target="$ROOT/references/$rel"
+    target="$ROOT/reproducibility/source/references/$rel"
     source="$REFERENCE_SOURCE/$rel"
 
     mkdir -p "$(dirname "$target")"
@@ -105,8 +105,8 @@ PY
 
 # Each run receives a new output directory. Existing validated data
 # are never overwritten.
-OUT_REL="reproducibility/generated_$(date +%Y%m%d_%H%M%S)"
-OUT_ROOT="$ROOT/$OUT_REL"
+OUT_REL="generated_$(date +%Y%m%d_%H%M%S)"
+OUT_ROOT="$ROOT/reproducibility/source/$OUT_REL"
 
 echo
 echo "========== REGENERATION SETTINGS =========="
