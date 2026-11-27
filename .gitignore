@@ -21,3 +21,7 @@ __pycache__/
 
 # Generated regeneration outputs
 /reproducibility/generated_*/
+
+# Local VM helper files
+PUBLISH_TO_GITHUB.sh
+VM_REPRO_DISCOVERY_REPORT.txt
