@@ -1,0 +1,16 @@
+# Large sequencing and alignment outputs
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.mmi
+*.sam
+*.cram
+
+# Temporary/runtime files
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
